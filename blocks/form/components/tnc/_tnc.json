@@ -60,21 +60,24 @@
       "id": "tnc",
       "fields": [
         {
-          "component": "tab",
+          "component": "container",
+          "name": "basic",
           "label": "Basic",
-          "name": "basic"
+          "collapsible": false,
+          "fields": [
+            {
+              "...": "../../models/form-common/_basic-input-fields.json#/fields"
+            },
+            {
+              "component": "boolean",
+              "name": "showLink",
+              "label": "Replace consent text with weblink(s)",
+              "valueType": "boolean"
+            }
+          ]
         },
         {
-          "...": "../../models/form-common/_basic-input-fields.json#/fields"
-        },
-        {
-          "component": "boolean",
-          "name": "showLink",
-          "label": "Replace consent text with weblink(s)",
-          "valueType": "boolean"
-        },
-        {
-          "...": "../../models/form-common/_help-container.json#/fields"
+        "...": "../../models/form-common/_help-container.json"
         }
       ]
     }

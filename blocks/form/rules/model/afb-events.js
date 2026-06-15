@@ -20,7 +20,7 @@
 
 /*
  *  Package: @aemforms/af-core
- *  Version: 0.22.167
+ *  Version: 0.22.116
  */
 var EventSource;
 (function (EventSource) {
@@ -135,8 +135,8 @@ class ValidationComplete extends ActionImpl {
     }
 }
 class Focus extends ActionImpl {
-    constructor(payload, dispatch = false) {
-        super(payload, 'focus', { dispatch });
+    constructor() {
+        super({}, 'focus', { dispatch: false });
     }
 }
 class Submit extends ActionImpl {
@@ -206,20 +206,5 @@ class RemoveInstance extends ActionImpl {
         super(payload, 'removeInstance');
     }
 }
-class RequestSuccess extends ActionImpl {
-    constructor(payload, dispatch = false) {
-        super(payload, 'requestSuccess', { dispatch });
-    }
-}
-class RequestFailure extends ActionImpl {
-    constructor(payload, dispatch = false) {
-        super(payload, 'requestFailure', { dispatch });
-    }
-}
-class ScriptError extends ActionImpl {
-    constructor(payload, dispatch = false) {
-        super(payload, 'scriptError', { dispatch });
-    }
-}
 
-export { AddInstance, AddItem, Blur, Change, Click, CustomEvent, ExecuteRule, FieldChanged, Focus, FormLoad, Initialize, Invalid, RemoveInstance, RemoveItem, RequestFailure, RequestSuccess, Reset, Save, ScriptError, Submit, SubmitError, SubmitFailure, SubmitSuccess, UIChange, Valid, ValidationComplete, propertyChange };
+export { AddInstance, AddItem, Blur, Change, Click, CustomEvent, ExecuteRule, FieldChanged, Focus, FormLoad, Initialize, Invalid, RemoveInstance, RemoveItem, Reset, Save, Submit, SubmitError, SubmitFailure, SubmitSuccess, UIChange, Valid, ValidationComplete, propertyChange };

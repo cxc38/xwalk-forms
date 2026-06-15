@@ -33,15 +33,14 @@
       "id": "wizard",
       "fields": [
         {
-          "component": "tab",
+          "component": "container",
+          "name": "basic",
           "label": "Basic",
-          "name": "basic"
+          "collapsible": false,
+          "...": "../../models/form-common/_basic-input-fields.json"
         },
         {
-          "...": "../../models/form-common/_basic-input-fields.json#/fields"
-        },
-        {
-          "...": "../../models/form-common/_help-container.json#/fields"
+        "...": "../../models/form-common/_help-container.json"
         }
       ]
     }
