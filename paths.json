@@ -1,8 +1,8 @@
 {
   "mappings": [
-    "/content/showcase/:/",
-    "/content/showcase/configuration:/.helix/config.json",
-    "/content/showcase/metadata:/metadata.json"
+    "/content/xwalk-forms/:/",
+    "/content/xwalk-forms/configuration:/.helix/config.json",
+    "/content/xwalk-forms/metadata:/metadata.json"
   ],
   "includes": [
     "/content/",
